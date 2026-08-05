@@ -1,0 +1,8 @@
+{
+  "name": "Class 6 Quiz App",
+  "description": "An interactive MS Office quiz application for 6th grade students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
